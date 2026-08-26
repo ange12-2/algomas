@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz cumpleaños Luz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="scene" class="scene scene--intro">
+    <section id="intro" class="screen screen--black">
+      <button id="startButton" class="white-button">se que estas ahi</button>
+    </section>
+
+    <section id="heartScreen" class="screen screen--cream hidden">
+      <button id="heartButton" class="heart-button" aria-label="Feliz cumpleaños Luz">
+        <span class="heart-shape"></span>
+        <span class="heart-label">feliz cumpleaños Luz</span>
+      </button>
+    </section>
+
+    <section id="treeScreen" class="screen screen--cream hidden">
+      <div class="ground"></div>
+
+      <div id="fallingHeart" class="falling-heart" aria-hidden="true">
+        <span></span>
+      </div>
+
+      <div id="tree" class="tree" aria-hidden="true">
+        <div class="trunk">
+          <i class="branch b1"></i>
+          <i class="branch b2"></i>
+          <i class="branch b3"></i>
+          <i class="branch b4"></i>
+          <i class="branch b5"></i>
+          <i class="branch b6"></i>
+        </div>
+        <div class="crown">
+          <span class="leaf-cluster c1"></span>
+          <span class="leaf-cluster c2"></span>
+          <span class="leaf-cluster c3"></span>
+          <span class="leaf-cluster c4"></span>
+          <span class="leaf-cluster c5"></span>
+          <span class="leaf-cluster c6"></span>
+          <span class="leaf-cluster c7"></span>
+          <span class="leaf-cluster c8"></span>
+        </div>
+      </div>
+
+      <div id="leaves" class="leaves" aria-hidden="true"></div>
+
+      <article id="message" class="message">
+        <p>
+          Si pudiera elegir un lugar<br />
+          sería ese momento donde te conocí,<br />
+          con esa sonrisa con la que me miraste<br />
+          y aún falta entregarte ese ramo de girasoles.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
